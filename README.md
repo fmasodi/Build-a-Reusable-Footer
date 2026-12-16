@@ -1,4 +1,4 @@
-# Build-a-Reusable-Footer
+# Build-a-Mood-Board
 
 A visual collage built with reusable React components.
 
